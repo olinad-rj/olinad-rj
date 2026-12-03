@@ -1,6 +1,6 @@
 # Hey, I'm Danilo (`@olinad-rj`)
 
-**Data Engineer** (Python, Hadoop, Databricks, Statistics) and builder of lightweight Windows utilities & AI/MCP tools — creator of **[Luma](https://lumadimmer.com/)**.
+**Data Engineer** (Python, PySpark, SQL, Hadoop, Databricks, Statistics) and builder of lightweight Windows utilities & AI/MCP tools — creator of **[Luma](https://lumadimmer.com/)**.
 
 ---
 
@@ -15,9 +15,10 @@
 
 **Data**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Statistics](https://img.shields.io/badge/Statistics-4C8CBF?style=flat-square)
 
 **Systems & Tools**  
