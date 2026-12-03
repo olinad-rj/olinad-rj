@@ -7,9 +7,9 @@ I enjoy building **fast, minimal, single-binary Windows tools**, native desktop 
 ---
 
 ### What I Build
-- **[Luma](https://lumadimmer.com/)** — Native Windows display & eye-care utility featuring a *Dark Smoked Glass* interface.
-- **[Luma MCP Commander](https://github.com/olinad-rj/luma-mcp-commander)** — Lightweight single-`.exe` Windows MCP server with embedded Tailscale Funnel (`tsnet`).
-- **[Codex Free Workbench](https://github.com/olinad-rj/codex-free-workbench)** — Zero-token failover workbench for OpenAI Codex Desktop.
+- **[Luma](https://lumadimmer.com/)** *(Main active project)* — Native Windows display & eye-care utility featuring a *Dark Smoked Glass* interface.
+- **[Luma MCP Commander](https://github.com/olinad-rj/luma-mcp-commander)** — Lightweight single-`.exe` tool with embedded Tailscale Funnel (`tsnet`) to connect **ChatGPT, Claude, and Gemini** to your PC, enabling them to read files and control your Windows computer.
+- **[Codex Free Workbench](https://github.com/olinad-rj/codex-free-workbench)** — Zero-token failover workbench for OpenAI Codex Desktop, focused on **personal use**.
 
 ---
 
